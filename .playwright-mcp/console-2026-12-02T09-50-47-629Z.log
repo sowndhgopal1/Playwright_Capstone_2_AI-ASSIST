@@ -1,0 +1,8 @@
+[  -14121ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://www.demoblaze.com/css/fonts/Lato-Regular.woff2 @ https://www.demoblaze.com/:0
+[  -13591ms] [WARNING] VIDEOJS: WARN: A plugin named "reloadSourceOnError" already exists. You may want to avoid re-registering plugins! @ https://www.demoblaze.com/node_modules/video.js/dist/video.min.js:11
+[  -13507ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://www.demoblaze.com/:0
+[  -13507ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://www.demoblaze.com/:0
+[   38939ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://www.demoblaze.com/css/fonts/Lato-Regular.woff2 @ https://www.demoblaze.com/:523
+[   39431ms] [WARNING] VIDEOJS: WARN: A plugin named "reloadSourceOnError" already exists. You may want to avoid re-registering plugins! @ https://www.demoblaze.com/node_modules/video.js/dist/video.min.js:11
+[   39649ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://www.demoblaze.com/:0
+[   39649ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://www.demoblaze.com/:0

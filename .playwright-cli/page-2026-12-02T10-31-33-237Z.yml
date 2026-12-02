@@ -1,0 +1,109 @@
+- generic [active] [ref=f4e1]:
+  - dialog [aria-hidden] [ref=f4e2]:
+    - document [ref=f4e3]:
+      - generic [ref=f4e4]:
+        - generic [ref=f4e5]:
+          - heading [level=5] [ref=f4e6]: New message
+          - button [ref=f4e7]: ×
+        - generic [ref=f4e9]:
+          - generic [ref=f4e10]:
+            - text: "Contact Email:"
+            - textbox [ref=f4e11]
+          - generic [ref=f4e12]:
+            - text: "Contact Name:"
+            - textbox [ref=f4e13]
+          - generic [ref=f4e14]:
+            - text: "Message:"
+            - textbox [ref=f4e15]
+        - generic [ref=f4e16]:
+          - button [ref=f4e17]: Close
+          - button [ref=f4e18]: Send message
+  - dialog [aria-hidden] [ref=f4e19]:
+    - document [ref=f4e20]:
+      - generic [ref=f4e21]:
+        - generic [ref=f4e22]:
+          - heading [level=5] [ref=f4e23]: Sign up
+          - button [ref=f4e24]: ×
+        - generic [ref=f4e26]:
+          - generic [ref=f4e27]:
+            - text: "Username:"
+            - textbox [ref=f4e28]
+          - generic [ref=f4e29]:
+            - text: "Password:"
+            - textbox [ref=f4e30]
+        - generic [ref=f4e31]:
+          - button [ref=f4e32]: Close
+          - button [ref=f4e33]: Sign up
+  - dialog [aria-hidden] [ref=f4e34]:
+    - document [ref=f4e35]:
+      - generic [ref=f4e36]:
+        - generic [ref=f4e37]:
+          - heading [level=5] [ref=f4e38]: Log in
+          - button [ref=f4e39]: ×
+        - generic [ref=f4e41]:
+          - generic [ref=f4e42]:
+            - text: "Username:"
+            - textbox [ref=f4e43]
+          - generic [ref=f4e44]:
+            - text: "Password:"
+            - textbox [ref=f4e45]
+        - generic [ref=f4e46]:
+          - button [ref=f4e47]: Close
+          - button [ref=f4e48]: Log in
+  - dialog [ref=f4e49]:
+    - generic [ref=f4e51]:
+      - generic [ref=f4e52]:
+        - heading "About us" [level=5] [ref=f4e53]
+        - button "Close" [ref=f4e54]: ×
+      - button "Close" [ref=f4e59]
+  - navigation [ref=f4e60]:
+    - button "Toggle navigation" [ref=f4e61]
+    - link "PRODUCT STORE" [ref=f4e62] [cursor=pointer]:
+      - /url: index.html
+    - list [ref=f4e65]:
+      - listitem [ref=f4e66]:
+        - link "Home (current)" [ref=f4e67] [cursor=pointer]:
+          - /url: index.html
+      - listitem [ref=f4e68]:
+        - link "Contact" [ref=f4e69] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=f4e70]:
+        - link "About us" [ref=f4e71] [cursor=pointer]:
+          - /url: "#"
+      - listitem [ref=f4e72]:
+        - link "Cart" [ref=f4e73] [cursor=pointer]:
+          - /url: cart.html
+      - listitem [ref=f4e74]:
+        - link "Log in" [ref=f4e75] [cursor=pointer]:
+          - /url: "#"
+      - listitem
+      - listitem
+      - listitem [ref=f4e76]:
+        - link "Sign up" [ref=f4e77] [cursor=pointer]:
+          - /url: "#"
+    - generic [ref=f4e79]:
+      - list [ref=f4e80]:
+        - listitem [ref=f4e81]
+        - listitem [ref=f4e82]
+        - listitem [ref=f4e83]
+      - generic [ref=f4e84]:
+        - img "First slide" [ref=f4e86]
+        - img "Second slide" [ref=f4e88]
+        - img "Third slide" [ref=f4e90]
+      - button "Previous" [ref=f4e91] [cursor=pointer]
+      - button "Next" [ref=f4e92] [cursor=pointer]
+  - generic [ref=f4e94]:
+    - generic [ref=f4e96]:
+      - link "CATEGORIES" [ref=f4e97] [cursor=pointer]:
+        - /url: ""
+      - link "Phones" [ref=f4e98] [cursor=pointer]:
+        - /url: "#"
+      - link "Laptops" [ref=f4e99] [cursor=pointer]:
+        - /url: "#"
+      - link "Monitors" [ref=f4e100] [cursor=pointer]:
+        - /url: "#"
+    - list [ref=f4e102]:
+      - listitem [ref=f4e103]:
+        - button "Previous" [ref=f4e104]
+      - listitem [ref=f4e105]:
+        - button "Next" [ref=f4e106] [cursor=pointer]
