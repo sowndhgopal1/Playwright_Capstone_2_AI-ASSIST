@@ -1,0 +1,11 @@
+{
+  "featured": "Samsung galaxy s6",
+  "mock": {
+    "category": "phone",
+    "description": "A product supplied by the Playwright test route.",
+    "id": 9001,
+    "image": "imgs/galaxy_s6.jpg",
+    "price": 123,
+    "title": "Playwright Mock Phone"
+  }
+}

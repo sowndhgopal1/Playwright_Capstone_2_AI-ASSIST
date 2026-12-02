@@ -1,0 +1,11 @@
+{
+  "usernamePrefix": "pw_capstone",
+  "checkout": {
+    "name": "Test Customer",
+    "country": "United States",
+    "city": "Seattle",
+    "card": "4111111111111111",
+    "month": "12",
+    "year": "2030"
+  }
+}

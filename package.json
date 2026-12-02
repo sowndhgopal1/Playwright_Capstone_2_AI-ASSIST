@@ -1,0 +1,31 @@
+{
+  "name": "playwright-ts-capstone",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:heal": "node scripts/failure-healer.js",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:ui": "playwright test tests/ui",
+    "test:a11y": "playwright test tests/a11y",
+    "test:visual": "playwright test tests/visual",
+    "test:api": "playwright test tests/api",
+    "report": "playwright show-report",
+    "cli": "playwright",
+    "init-agents": "npx playwright init-agents --loop=vscode"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/cli": "^0.1.25",
+    "@playwright/test": "^1.65.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\sowndharya.gopal\\Workspace\\Playwright_TS_capstone2\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/api/network.spec.ts",
+      "--project=chromium",
+      "--workers=1",
+      "--output=reports/healer-evidence/mock-data-verified"
+    ],
+    "configFile": "C:\\Users\\sowndharya.gopal\\Workspace\\Playwright_TS_capstone2\\playwright.config.ts",
+    "rootDir": "C:/Users/sowndharya.gopal/Workspace/Playwright_TS_capstone2/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/sowndharya.gopal/Workspace/Playwright_TS_capstone2/reports/healer-evidence/mock-data-verified",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/sowndharya.gopal/Workspace/Playwright_TS_capstone2/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/sowndharya.gopal/Workspace/Playwright_TS_capstone2/reports/healer-evidence/mock-data-verified",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/sowndharya.gopal/Workspace/Playwright_TS_capstone2/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/sowndharya.gopal/Workspace/Playwright_TS_capstone2/reports/healer-evidence/mock-data-verified",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/sowndharya.gopal/Workspace/Playwright_TS_capstone2/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\sowndharya.gopal\\Workspace\\Playwright_TS_capstone2\\reports\\healer-evidence\\mock-data-verified",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\sowndharya.gopal\\Workspace\\Playwright_TS_capstone2\\tests",
+        "snapshotDir": "C:\\Users\\sowndharya.gopal\\Workspace\\Playwright_TS_capstone2\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://www.demoblaze.com",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/html",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "api\\network.spec.ts",
+      "file": "api/network.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "mock the product API and block third-party tracking",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 12693,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#tbodyid .card').locator('.card-title a')\nTimeout: 5000ms\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"Playwright Mock Phone\",\u001b[39m\n\u001b[31m+   \"Wrong mock product\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#tbodyid .card').locator('.card-title a') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#tbodyid .card').locator('.card-title a')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m    8 × locator resolved to 1 element\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#tbodyid .card').locator('.card-title a')\nTimeout: 5000ms\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"Playwright Mock Phone\",\u001b[39m\n\u001b[31m+   \"Wrong mock product\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#tbodyid .card').locator('.card-title a') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#tbodyid .card').locator('.card-title a')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m    8 × locator resolved to 1 element\u001b[22m\n\n    at C:\\Users\\sowndharya.gopal\\Workspace\\Playwright_TS_capstone2\\tests\\api\\network.spec.ts:32:45",
+                    "location": {
+                      "file": "C:\\Users\\sowndharya.gopal\\Workspace\\Playwright_TS_capstone2\\tests\\api\\network.spec.ts",
+                      "column": 45,
+                      "line": 32
+                    },
+                    "snippet": " \u001b[90m 30 |\u001b[39m\n \u001b[90m 31 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 32 |\u001b[39m   \u001b[36mawait\u001b[39m expect(inventoryPage\u001b[33m.\u001b[39mproductTitles)\u001b[33m.\u001b[39mtoHaveText([mockedProduct\u001b[33m.\u001b[39mtitle])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 33 |\u001b[39m   expect(catalogRequests)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 35 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\sowndharya.gopal\\Workspace\\Playwright_TS_capstone2\\tests\\api\\network.spec.ts",
+                        "column": 45,
+                        "line": 32
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#tbodyid .card').locator('.card-title a')\nTimeout: 5000ms\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"Playwright Mock Phone\",\u001b[39m\n\u001b[31m+   \"Wrong mock product\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('#tbodyid .card').locator('.card-title a') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#tbodyid .card').locator('.card-title a')\u001b[22m\n\u001b[2m    5 × locator resolved to 0 elements\u001b[22m\n\u001b[2m    8 × locator resolved to 1 element\u001b[22m\n\n\n  30 |\n  31 |   await page.goto('/');\n> 32 |   await expect(inventoryPage.productTitles).toHaveText([mockedProduct.title]);\n     |                                             ^\n  33 |   expect(catalogRequests).toBe(1);\n  34 | });\n  35 |\n    at C:\\Users\\sowndharya.gopal\\Workspace\\Playwright_TS_capstone2\\tests\\api\\network.spec.ts:32:45"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T10:36:29.774Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\sowndharya.gopal\\Workspace\\Playwright_TS_capstone2\\reports\\healer-evidence\\mock-data-verified\\api-network-mock-the-produ-58e91--block-third-party-tracking-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\sowndharya.gopal\\Workspace\\Playwright_TS_capstone2\\reports\\healer-evidence\\mock-data-verified\\api-network-mock-the-produ-58e91--block-third-party-tracking-chromium\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\sowndharya.gopal\\Workspace\\Playwright_TS_capstone2\\reports\\healer-evidence\\mock-data-verified\\api-network-mock-the-produ-58e91--block-third-party-tracking-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\sowndharya.gopal\\Workspace\\Playwright_TS_capstone2\\reports\\healer-evidence\\mock-data-verified\\api-network-mock-the-produ-58e91--block-third-party-tracking-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\sowndharya.gopal\\Workspace\\Playwright_TS_capstone2\\tests\\api\\network.spec.ts",
+                    "column": 45,
+                    "line": 32
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a1b623f82ceb30ca558e-cd1d8392d29353782074",
+          "file": "api/network.spec.ts",
+          "line": 5,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T10:36:28.852Z",
+    "duration": 16026.035000000002,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}
